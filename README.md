@@ -20,6 +20,11 @@ This repository contains my Deep Learning lab notebooks and experiments implemen
 | 12 | [Lab_12_RNN_LSTM_Next_Word_Prediction.ipynb](Lab_12_RNN_LSTM_Next_Word_Prediction.ipynb) | Next-word prediction and text generation using RNN and LSTM language models |
 | 13 | [Lab_13_Word_Embeddings_Word2Vec_GloVe_tSNE.ipynb](Lab_13_Word_Embeddings_Word2Vec_GloVe_tSNE.ipynb) | Word2Vec (Skip-gram & CBOW), GloVe co-occurrence embeddings, and t-SNE / PCA visualizations |
 
+## Lab PDFs
+
+- **Combined Lab File:** [DL_Labs_Combined.pdf](DL_Labs_Combined.pdf) (all 13 labs with outputs and plots)
+- **Individual PDFs:** Available in the [`PDFs/`](PDFs/) directory
+
 ## Earlier Notebooks
 
 The repository also keeps my earlier Colab notebooks:
