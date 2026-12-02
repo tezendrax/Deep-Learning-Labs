@@ -1,197 +1,55 @@
-# 🧠 Deep Learning Labs
+# Deep Learning Labs
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)](https://pytorch.org/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00.svg)](https://www.tensorflow.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+This repository contains my Deep Learning lab notebooks and experiments implemented using PyTorch, NumPy, OpenCV, and Scikit-learn.
 
-Welcome to the **Deep Learning Labs** repository! This repository contains a curated collection of hands-on lab experiments, model implementations from scratch, neural network architectures, and deep learning projects using **PyTorch**, **TensorFlow/Keras**, and **Python**.
+## Lab Notebooks
 
----
+| # | Notebook | Topic |
+|---|----------|-------|
+| 01 | [Lab_01_PyTorch_Tensors_Operations.ipynb](Lab_01_PyTorch_Tensors_Operations.ipynb) | PyTorch tensor creation, indexing, element-wise ops, and matrix multiplication |
+| 02 | [Lab_02_Logistic_Regression_From_Scratch.ipynb](Lab_02_Logistic_Regression_From_Scratch.ipynb) | Binary logistic regression from scratch in NumPy (sigmoid, BCE loss, gradient descent, decision boundary) |
+| 03 | [Lab_03_PyTorch_MLP_MNIST_Basics.ipynb](Lab_03_PyTorch_MLP_MNIST_Basics.ipynb) | Building and training a basic MLP on MNIST with autograd inspection |
+| 04 | [Lab_04_PyTorch_MLP_MNIST_Complete.ipynb](Lab_04_PyTorch_MLP_MNIST_Complete.ipynb) | Full MNIST MLP training, loss/accuracy curves, error analysis, and model saving |
+| 05 | [Lab_05_Optimization_Algorithms.ipynb](Lab_05_Optimization_Algorithms.ipynb) | Comparing SGD, SGD + Momentum, RMSprop, and Adam on the Digits dataset |
+| 06 | [Lab_06_Regularization_L1_L2_Early_Stopping.ipynb](Lab_06_Regularization_L1_L2_Early_Stopping.ipynb) | L1, L2 weight decay, L1+L2, and early stopping on CIFAR-10 using an MLP |
+| 07 | [Lab_07_Overfitting_Regularization_Image.ipynb](Lab_07_Overfitting_Regularization_Image.ipynb) | Handling overfitting on Fashion-MNIST using data augmentation, early stopping, and Gaussian noise |
+| 08 | [Lab_08_RNN_and_LSTM_Time_Series.ipynb](Lab_08_RNN_and_LSTM_Time_Series.ipynb) | Sequence forecasting with vanilla RNN and LSTM on synthetic time-series data |
+| 09 | [Lab_09_CNN_CIFAR10.ipynb](Lab_09_CNN_CIFAR10.ipynb) | Multi-block CNN with BatchNorm and Dropout for CIFAR-10 image classification |
+| 10 | [Lab_10_Transfer_Learning_AlexNet_VGG16.ipynb](Lab_10_Transfer_Learning_AlexNet_VGG16.ipynb) | Two-stage fine-tuning of pretrained AlexNet and VGG-16 on a 4-class pet dataset |
+| 11 | [Lab_11_Object_Detection_Face_Detection.ipynb](Lab_11_Object_Detection_Face_Detection.ipynb) | Object detection with Faster R-CNN and face detection using OpenCV DNN |
+| 12 | [Lab_12_RNN_LSTM_Next_Word_Prediction.ipynb](Lab_12_RNN_LSTM_Next_Word_Prediction.ipynb) | Next-word prediction and text generation using RNN and LSTM language models |
+| 13 | [Lab_13_Word_Embeddings_Word2Vec_GloVe_tSNE.ipynb](Lab_13_Word_Embeddings_Word2Vec_GloVe_tSNE.ipynb) | Word2Vec (Skip-gram & CBOW), GloVe co-occurrence embeddings, and t-SNE / PCA visualizations |
 
-## 📌 Table of Contents
+## Earlier Notebooks
 
-- [Overview](#-overview)
-- [Repository Structure](#-repository-structure)
-- [Lab Modules](#-lab-modules)
-  - [Lab 1: Foundations & Multi-Layer Perceptrons (MLP)](#lab-1-foundations--multi-layer-perceptrons-mlp)
-  - [Lab 2: Optimization Algorithms & Regularization](#lab-2-optimization-algorithms--regularization)
-  - [Lab 3: Convolutional Neural Networks (CNNs)](#lab-3-convolutional-neural-networks-cnns)
-  - [Lab 4: Recurrent Neural Networks & Sequence Modeling](#lab-4-recurrent-neural-networks--sequence-modeling)
-  - [Lab 5: Autoencoders & Representation Learning](#lab-5-autoencoders--representation-learning)
-  - [Lab 6: Generative Adversarial Networks (GANs)](#lab-6-generative-adversarial-networks-gans)
-  - [Lab 7: Attention Mechanisms & Transformers](#lab-7-attention-mechanisms--transformers)
-- [Prerequisites & Installation](#-prerequisites--installation)
-- [Getting Started](#-getting-started)
-- [Visualizations & Results](#-visualizations--results)
-- [Contributing](#-contributing)
-- [License](#-license)
+The repository also keeps my earlier Colab notebooks:
+- `DL_Lab_1.ipynb`
+- `DL_Lab_2.ipynb`
+- `DL_Lab_3_Logistic_Regression.ipynb`
+- `DL_Lab_4.ipynb`
+- `Lab_6_Regularization_L1_L2_Early_Stopping_PyTorch_CIFAR10.ipynb`
 
----
+## Setup & Usage
 
-## 🔬 Overview
-
-This repository serves as a comprehensive practical guide for understanding core concepts and state-of-the-art techniques in Deep Learning. Each lab includes:
-- 📖 **Theoretical Notes & Mathematical Foundations**
-- 💻 **Clean, Well-Documented Code (Jupyter Notebooks & Python Scripts)**
-- 📊 **Model Training Logs, Loss Curves & Evaluation Metrics**
-- 🚀 **Interactive Google Colab Notebooks**
-
----
-
-## 📂 Repository Structure
-
-```text
-Deep-Learning-Labs/
-│
-├── 01-MLP-Foundations/
-│   ├── perceptron_from_scratch.py
-│   ├── mlp_forward_backward_propagation.ipynb
-│   └── activation_functions_visualized.ipynb
-│
-├── 02-Optimization-Regularization/
-│   ├── gradient_descent_variants.ipynb
-│   ├── dropout_and_batchnorm.ipynb
-│   └── weight_initialization.ipynb
-│
-├── 03-CNN-Image-Classification/
-│   ├── cnn_from_scratch_mnist.ipynb
-│   ├── transfer_learning_resnet_vgg.ipynb
-│   └── data_augmentation_techniques.ipynb
-│
-├── 04-RNN-LSTM-Sequence-Models/
-│   ├── rnn_text_generation.ipynb
-│   ├── lstm_time_series_forecasting.ipynb
-│   └── gru_sentiment_analysis.ipynb
-│
-├── 05-Autoencoders-VAEs/
-│   ├── vanilla_convolutional_autoencoders.ipynb
-│   └── variational_autoencoder_vae.ipynb
-│
-├── 06-GANs-Generative-Models/
-│   ├── vanilla_gan_mnist.ipynb
-│   └── dcgan_image_generation.ipynb
-│
-├── 07-Transformers-Attention/
-│   ├── self_attention_from_scratch.ipynb
-│   └── fine_tuning_bert_huggingface.ipynb
-│
-├── datasets/            # Sample datasets & data download scripts
-├── utils/               # Helper scripts for plotting and metrics
-├── requirements.txt     # Python dependencies
-└── README.md            # Repository overview
-```
-
----
-
-## 🧪 Lab Modules
-
-### Lab 1: Foundations & Multi-Layer Perceptrons (MLP)
-- **Topics**: Perceptron learning algorithm, activation functions (Sigmoid, Tanh, ReLU, Softmax), forward pass, backpropagation algorithm, cross-entropy loss.
-- **Key Task**: Implementing a complete Multi-Layer Perceptron from scratch using NumPy.
-
-### Lab 2: Optimization Algorithms & Regularization
-- **Topics**: SGD, Momentum, RMSprop, Adam optimizer; L1/L2 regularization (weight decay), Dropout layers, Batch Normalization, Learning Rate Schedules.
-- **Key Task**: Comparing optimization convergence speed and combating overfitting on noisy data.
-
-### Lab 3: Convolutional Neural Networks (CNNs)
-- **Topics**: Convolution operations, kernel filters, pooling (Max/Avg), stride, padding, receptive fields, popular architectures (LeNet-5, AlexNet, VGG16, ResNet50).
-- **Key Task**: Image classification on CIFAR-10/MNIST and applying Transfer Learning.
-
-### Lab 4: Recurrent Neural Networks & Sequence Modeling
-- **Topics**: Sequential data processing, Vanishing/Exploding Gradient Problem, Long Short-Term Memory (LSTM), Gated Recurrent Units (GRU), Bidirectional RNNs.
-- **Key Task**: Time-series forecasting and sequence-to-sequence text generation.
-
-### Lab 5: Autoencoders & Representation Learning
-- **Topics**: Dimensionality reduction, feature extraction, Denoising Autoencoders, Convolutional Autoencoders, Variational Autoencoders (VAEs), KL Divergence.
-- **Key Task**: Image reconstruction, noise removal, and latent space visualization.
-
-### Lab 6: Generative Adversarial Networks (GANs)
-- **Topics**: Minimax game formulation, Generator & Discriminator network dynamics, Deep Convolutional GANs (DCGAN), Wasserstein GAN (WGAN).
-- **Key Task**: Synthetic image generation from random noise vectors.
-
-### Lab 7: Attention Mechanisms & Transformers
-- **Topics**: Scaled Dot-Product Attention, Multi-Head Self-Attention, Positional Encodings, Transformer Encoder & Decoder architectures, BERT & Vision Transformers (ViT).
-- **Key Task**: Implementing self-attention from scratch and fine-tuning a pretrained Transformer.
-
----
-
-## 🛠️ Prerequisites & Installation
-
-### Prerequisites
-- Python `3.10` or higher
-- `pip` package manager
-- (Optional) CUDA-enabled GPU for accelerated training
-
-### Installation
-
-1. **Clone the repository**:
+1. Clone the repository:
    ```bash
    git clone https://github.com/tezendrax/Deep-Learning-Labs.git
    cd Deep-Learning-Labs
    ```
 
-2. **Create and activate a virtual environment**:
-   - **On Linux/macOS**:
-     ```bash
-     python3 -m venv venv
-     source venv/bin/activate
-     ```
-   - **On Windows**:
-     ```powershell
-     python -m venv venv
-     .\venv\Scripts\activate
-     ```
-
-3. **Install required dependencies**:
+2. Create a virtual environment and install dependencies:
    ```bash
+   python -m venv venv
+   # Linux/macOS: source venv/bin/activate
+   # Windows: .\venv\Scripts\activate
    pip install -r requirements.txt
    ```
 
----
+3. Open the notebooks in Jupyter or VS Code:
+   ```bash
+   jupyter notebook
+   ```
 
-## 🚀 Getting Started
+## Author
 
-Launch Jupyter Notebook or JupyterLab to explore the labs:
-
-```bash
-jupyter notebook
-```
-
-Alternatively, you can open any notebook directly in **Google Colab** by clicking the badges provided inside each lab folder.
-
----
-
-## 📊 Requirements (`requirements.txt`)
-
-Key libraries used across the labs:
-- `torch` / `torchvision`
-- `tensorflow` / `keras`
-- `numpy` & `pandas`
-- `matplotlib` & `seaborn`
-- `scikit-learn`
-- `jupyter` / `notebook`
-- `transformers` & `datasets`
-
----
-
-## 🤝 Contributing
-
-Contributions, bug reports, and suggestions are always welcome! Feel free to:
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingLab`)
-3. Commit your changes (`git commit -m 'Add new lab experiment'`)
-4. Push to the branch (`git push origin feature/AmazingLab`)
-5. Open a Pull Request
-
----
-
-## 📜 License
-
-Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
-
----
-
-<p align="center">
-  Crafted with ❤️ by <a href="https://github.com/tezendrax">Tejendra Singh</a>
-</p>
+Tejendra Singh ([@tezendrax](https://github.com/tezendrax))
